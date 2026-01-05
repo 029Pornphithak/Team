@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Pornpitak - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e293b;
+            --text-color: #334155;
+            --bg-color: #f8fafc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Kanit', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid white;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: -50px auto 50px;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .info-item b {
+            color: var(--secondary-color);
+        }
+
+        .skills-tag {
+            display: inline-block;
+            background: #e0e7ff;
+            color: #4338ca;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #64748b;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .contact-btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="https://via.placeholder.com/150" alt="พรพิทักษ์ โพธิ์รังนก" class="profile-img">
+        <h1>พรพิทักษ์ โพธิ์รังนก (ทีม)</h1>
+        <p>Digital Business Technology | Freelance Developer</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>ข้อมูลส่วนตัว (Personal Info)</h2>
+            <div class="info-grid">
+                <div class="info-item"><b>ชื่อ-นามสกุล:</b> พรพิทักษ์ โพธิ์รังนก</div>
+                <div class="info-item"><b>ชื่อเล่น:</b> ทีม</div>
+                <div class="info-item"><b>อายุ:</b> 19 ปี (24 กรกฎาคม 2549)</div>
+                <div class="info-item"><b>สัญชาติ:</b> ไทย (ศาสนาพุทธ)</div>
+                <div class="info-item"><b>รูปร่าง:</b> ส่วนสูง 197 cm / น้ำหนัก 80 kg</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>การศึกษา (Education)</h2>
+            <p><b>มหาวิทยาลัยเทคโนโลยีราชมงคลสุวรรณภูมิ</b></p>
+            <p>คณะบริหารธุรกิจและเทคโนโลยีสารสนเทศ</p>
+            <p>สาขาเทคโนโลยีธุรกิจดิจิทัล</p>
+        </div>
+
+        <div class="card">
+            <h2>ทักษะด้านคอมพิวเตอร์ (Computer Skills)</h2>
+            <div class="skills-tag">Web Development</div>
+            <div class="skills-tag">Digital Business Strategy</div>
+            <div class="skills-tag">Data Analysis</div>
+            <div class="skills-tag">Microsoft Office Specialist</div>
+            <div class="skills-tag">Graphic Design Basics</div>
+            <p style="margin-top: 15px; color: #64748b;">* พร้อมเรียนรู้เทคโนโลยีใหม่ๆ และมุ่งมั่นสร้างผลงานที่มีคุณภาพ</p>
+        </div>
+
+        <div class="card" style="text-align: center;">
+            <h2>สนใจจ้างงาน Freelance</h2>
+            <p>ติดต่อสอบถามรายละเอียดเพิ่มเติม หรือดูผลงานอื่นๆ ได้ที่นี่</p>
+            <a href="mailto:yourmail@gmail.com" class="contact-btn">ส่งอีเมลหาผม</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Pornpitak Phorangnok. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
